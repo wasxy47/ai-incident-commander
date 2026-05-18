@@ -189,7 +189,9 @@ ai-incident-commander/
 ```bash
 cd backend
 python -m venv .venv
-source .venv/bin/activate  # (or .\.venv\Scripts\activate on Windows)
+source .venv/bin/activate
+or  
+( .\.venv\Scripts\activate on Windows)
 pip install -r requirements.txt
 
 # Configure your environment
@@ -227,4 +229,4 @@ Navigate to `http://localhost:3000` to access the Mission Control dashboard.
 4. **Test Resilience**: Use the Chaos Engineering panel to inject a 100% Timeout failure into the `fetch_logs_tool`. Watch the agent hit the error, route to the `error_handler`, and intelligently retry or seek alternative telemetry.
 
 ---
-*Developed by Abdul — Advanced AI Systems Engineering Portfolio Project.*
+*Developed by Abdul Wasay — Advanced AI Systems Engineering Project.*
