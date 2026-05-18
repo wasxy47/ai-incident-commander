@@ -1,22 +1,9 @@
 <div align="center">
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                      HERO SECTION                             -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- HERO BANNER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:003459,60:006494,100:00D4FF&height=220&section=header&text=SentinelOps&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Autonomous%20AI%20Incident%20Commander&descSize=20&descAlignY=58&descColor=a0c4ff&animation=fadeIn" alt="SentinelOps Banner" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=14&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=500&lines=Autonomous+AI+Incident+Commander;Stateful+LangGraph+Workflow+Engine;Human-in-the-Loop+SRE+Platform;Real-time+WebSocket+Telemetry" alt="Typing SVG" />
-
-<br/>
-
-<h1>
-
-```
- ╔═══════════════════════════════════╗
- ║   🛡️  S E N T I N E L O P S      ║
- ╚═══════════════════════════════════╝
-```
-
-</h1>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2800&pause=1200&color=00D4FF&center=true&vCenter=true&multiline=false&width=620&lines=🛡️+Stateful+LangGraph+Workflow+Engine;⚡+Human-in-the-Loop+SRE+Platform;📡+Real-time+WebSocket+Telemetry;🔥+Autonomous+Root+Cause+Analysis" alt="Typing SVG" />
 
 <h3>
   <samp>Autonomous AI Incident Commander · SRE Simulation Platform</samp>
