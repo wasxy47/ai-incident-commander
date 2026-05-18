@@ -367,10 +367,16 @@ cd backend
 
 # Create & activate virtual environment
 python -m venv .venv
+<<<<<<< HEAD
 source .venv/bin/activate        # Linux/macOS
 # .\.venv\Scripts\activate       # Windows PowerShell
 
 # Install dependencies
+=======
+source .venv/bin/activate
+or  
+( .\.venv\Scripts\activate on Windows)
+>>>>>>> dd922d110db190ee74290a4566b53171abe6c2ef
 pip install -r requirements.txt
 
 # Configure environment variables
@@ -414,6 +420,7 @@ npm run dev
 | **5** | Open **Advanced Chaos** tab | Inject a `100% Timeout` fault into `fetch_logs_tool` — watch the agent hit `error_handler`, retry 3×, then adapt |
 
 ---
+<<<<<<< HEAD
 
 ## 🛠️ Technology Stack
 
@@ -452,3 +459,6 @@ npm run dev
 </sub>
 
 </div>
+=======
+*Developed by Abdul Wasay — Advanced AI Systems Engineering Project.*
+>>>>>>> dd922d110db190ee74290a4566b53171abe6c2ef
