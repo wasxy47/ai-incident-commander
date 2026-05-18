@@ -9,8 +9,13 @@
 <br/>
 
 <h1>
-  <img src="https://img.icons8.com/?size=60&id=114368&format=png&color=00D4FF" width="55" align="center" alt="Shield"/>
-  &nbsp;SentinelOps
+
+```
+ ╔═══════════════════════════════════╗
+ ║   🛡️  S E N T I N E L O P S      ║
+ ╚═══════════════════════════════════╝
+```
+
 </h1>
 
 <h3>
@@ -367,16 +372,10 @@ cd backend
 
 # Create & activate virtual environment
 python -m venv .venv
-<<<<<<< HEAD
 source .venv/bin/activate        # Linux/macOS
-# .\.venv\Scripts\activate       # Windows PowerShell
+# .\venv\Scripts\activate        # Windows PowerShell
 
 # Install dependencies
-=======
-source .venv/bin/activate
-or  
-( .\.venv\Scripts\activate on Windows)
->>>>>>> dd922d110db190ee74290a4566b53171abe6c2ef
 pip install -r requirements.txt
 
 # Configure environment variables
@@ -420,7 +419,6 @@ npm run dev
 | **5** | Open **Advanced Chaos** tab | Inject a `100% Timeout` fault into `fetch_logs_tool` — watch the agent hit `error_handler`, retry 3×, then adapt |
 
 ---
-<<<<<<< HEAD
 
 ## 🛠️ Technology Stack
 
@@ -428,13 +426,13 @@ npm run dev
 
 | Layer | Technology | Role |
 |-------|-----------|------|
-| **Agent Orchestration** | <img src="https://img.shields.io/badge/LangGraph-f97316?logo=langchain&logoColor=white&style=flat-square"/> | Stateful cyclic workflow graph |
+| **Agent Orchestration** | <img src="https://img.shields.io/badge/LangGraph-Agentic_Workflow-f97316?logo=langchain&logoColor=white&style=flat-square"/> | Stateful cyclic workflow graph |
 | **LLM Inference** | <img src="https://img.shields.io/badge/Groq_LLaMA_3.3_70B-8b5cf6?logo=meta&logoColor=white&style=flat-square"/> | Node reasoning & tool-calling |
-| **Backend API** | <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white&style=flat-square"/> | REST + WebSocket server |
+| **Backend API** | <img src="https://img.shields.io/badge/FastAPI-0.115+-009688?logo=fastapi&logoColor=white&style=flat-square"/> | REST + WebSocket server |
 | **Frontend** | <img src="https://img.shields.io/badge/Next.js_15-000?logo=next.js&logoColor=white&style=flat-square"/> | Mission Control dashboard |
-| **Short-term Memory** | <img src="https://img.shields.io/badge/Upstash_Redis-dc2626?logo=redis&logoColor=white&style=flat-square"/> | Graph checkpoints & state |
-| **Long-term Memory** | <img src="https://img.shields.io/badge/PostgreSQL-1d4ed8?logo=postgresql&logoColor=white&style=flat-square"/> | Post-mortem archive |
-| **Styling** | <img src="https://img.shields.io/badge/Tailwind_v4-0ea5e9?logo=tailwindcss&logoColor=white&style=flat-square"/> | Dark brutalist UI theme |
+| **Short-term Memory** | <img src="https://img.shields.io/badge/Upstash_Redis-State_Store-dc2626?logo=redis&logoColor=white&style=flat-square"/> | Graph checkpoints & state |
+| **Long-term Memory** | <img src="https://img.shields.io/badge/PostgreSQL-Archival_Memory-1d4ed8?logo=postgresql&logoColor=white&style=flat-square"/> | Post-mortem archive |
+| **Styling** | <img src="https://img.shields.io/badge/Tailwind_v4-UI_Framework-0ea5e9?logo=tailwindcss&logoColor=white&style=flat-square"/> | Dark brutalist UI theme |
 
 </div>
 
@@ -444,21 +442,20 @@ npm run dev
 
 <br/>
 
-**Built by [Abdul](https://github.com/abdul) — Advanced AI Systems Engineering Portfolio**
-
-<br/>
-
-<img src="https://img.shields.io/badge/Made%20with-❤️%20%26%20Python-red?style=for-the-badge" alt="Made with love and Python"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=13&duration=4000&pause=2000&color=00D4FF&center=true&vCenter=true&width=600&lines=Built+by+Abdul+Wasay+%E2%80%94+AI+Systems+Engineering;Portfolio+Project+%7C+LangGraph+%2B+FastAPI+%2B+Next.js" alt="Footer Typing SVG" />
 
 <br/><br/>
 
-<sub>
-  <samp>
-    SentinelOps · Autonomous SRE · LangGraph · FastAPI · Next.js 15
-  </samp>
-</sub>
+[![GitHub](https://img.shields.io/badge/wasxy47-Follow_on_GitHub-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wasxy47)
+&nbsp;
+[![Portfolio](https://img.shields.io/badge/Portfolio-AI_Systems_Engineering-00D4FF?style=for-the-badge&logo=lightning&logoColor=white)](#)
+
+<br/>
+
+<img src="https://img.shields.io/badge/Made_with-Python_%2B_TypeScript_%2B_%E2%9D%A4%EF%B8%8F-1a1a2e?style=for-the-badge&logo=python&logoColor=00D4FF" alt="Made with Python + TypeScript"/>
+
+<br/><br/>
+
+<sub><samp>SentinelOps &nbsp;·&nbsp; Autonomous SRE &nbsp;·&nbsp; LangGraph &nbsp;·&nbsp; FastAPI &nbsp;·&nbsp; Next.js 15 &nbsp;·&nbsp; © 2026 Abdul Wasay</samp></sub>
 
 </div>
-=======
-*Developed by Abdul Wasay — Advanced AI Systems Engineering Project.*
->>>>>>> dd922d110db190ee74290a4566b53171abe6c2ef
